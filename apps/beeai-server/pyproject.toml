@@ -9,7 +9,7 @@ dependencies = [
     "beeai-sdk==0.0.16",
     "acp-sdk", # version determined by beeai-sdk
     "aiohttp>=3.11.11",
-    "anyio>=4.8.0",
+    "anyio>=4.14.2",
     "asgiref>=3.8.1",
     "backports-tarfile>=1.2.0",
     "fastapi[standard]>=0.115.7",
